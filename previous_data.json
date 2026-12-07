@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30 18:58 UTC",
+  "generatedAt": "2026-12-07 19:03 UTC",
   "entries": [
     {
       "name": "Armand DUPLANTIS",
@@ -12671,7 +12671,7 @@
       "date": "2026-11-26",
       "dob": "2001-01-08",
       "venue": "Olympic Park Warm Up Arena, Sydney (AUS)",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Diego CONSTANTINO",
@@ -14339,7 +14339,7 @@
       "date": "2026-01-15",
       "dob": "2009-05-07",
       "venue": "Murmansk (RUS) (i)",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Deryk THEODORE",
@@ -14363,7 +14363,7 @@
       "date": "2026-01-16",
       "dob": "1988-02-05",
       "venue": "VGAFK Arena, Volgograd (RUS) (i)",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Mark NOVIKOV",
@@ -14375,7 +14375,7 @@
       "date": "2026-01-16",
       "dob": "2003-10-22",
       "venue": "VGAFK Arena, Volgograd (RUS) (i)",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Quinn PASCUAL",
@@ -16262,6 +16262,18 @@
       "isNew": false
     },
     {
+      "name": "Jason FIELD",
+      "country": "USA",
+      "gender": "m",
+      "ageClass": "senior",
+      "mark": 4.8,
+      "unit": "m",
+      "date": "2026-12-06",
+      "dob": "",
+      "venue": "JDL Fast Track, Winston Salem, NC (USA) (i)",
+      "isNew": true
+    },
+    {
       "name": "André FAESEN",
       "country": "NED",
       "gender": "m",
@@ -17990,18 +18002,6 @@
       "isNew": false
     },
     {
-      "name": "Riley BLACKMON",
-      "country": "USA",
-      "gender": "m",
-      "ageClass": "senior",
-      "mark": 4.72,
-      "unit": "m",
-      "date": "2026-05-14",
-      "dob": "",
-      "venue": "Mike A. Myers Stadium, Austin, TX (USA)",
-      "isNew": false
-    },
-    {
       "name": "Nina KENNEDY",
       "country": "AUS",
       "gender": "w",
@@ -18806,6 +18806,18 @@
       "isNew": false
     },
     {
+      "name": "Jamison HARDING",
+      "country": "AUS",
+      "gender": "w",
+      "ageClass": "u18",
+      "mark": 4.5,
+      "unit": "m",
+      "date": "2026-12-05",
+      "dob": "2009-09-28",
+      "venue": "WA Athletics Stadium, Perth (AUS)",
+      "isNew": true
+    },
+    {
       "name": "Sara BORTON",
       "country": "USA",
       "gender": "w",
@@ -19546,18 +19558,6 @@
       "unit": "m",
       "date": "2026-08-08",
       "dob": "2007-08-15",
-      "venue": "Hayward Field, Eugene, OR (USA)",
-      "isNew": false
-    },
-    {
-      "name": "Jamison HARDING",
-      "country": "AUS",
-      "gender": "w",
-      "ageClass": "u18",
-      "mark": 4.35,
-      "unit": "m",
-      "date": "2026-08-08",
-      "dob": "2009-09-28",
       "venue": "Hayward Field, Eugene, OR (USA)",
       "isNew": false
     },
@@ -20390,7 +20390,7 @@
       "isNew": false
     },
     {
-      "name": "Baranica ELANGOAN",
+      "name": "Baranica ELANGOVAN",
       "country": "IND",
       "gender": "w",
       "ageClass": "senior",
@@ -20399,7 +20399,7 @@
       "date": "2026-05-03",
       "dob": "1997-02-03",
       "venue": "Kalinga Stadium, Bhubaneshwar (IND) (i)",
-      "isNew": false
+      "isNew": true
     },
     {
       "name": "Alisona Diāna NEIDERE",
@@ -23987,7 +23987,7 @@
       "date": "2026-11-28",
       "dob": "2008-09-25",
       "venue": "QSAC Warm Up Track, Brisbane (AUS)",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Maria KIMPSON",
@@ -26186,6 +26186,18 @@
       "isNew": false
     },
     {
+      "name": "Madisyn WILLIAMS",
+      "country": "USA",
+      "gender": "w",
+      "ageClass": "senior",
+      "mark": 3.9,
+      "unit": "m",
+      "date": "2026-12-06",
+      "dob": "",
+      "venue": "JDL Fast Track, Winston Salem, NC (USA) (i)",
+      "isNew": true
+    },
+    {
       "name": "Kyla SHOPPACH",
       "country": "USA",
       "gender": "w",
@@ -27470,18 +27482,6 @@
       "isNew": false
     },
     {
-      "name": "Madisyn WILLIAMS",
-      "country": "USA",
-      "gender": "w",
-      "ageClass": "senior",
-      "mark": 3.82,
-      "unit": "m",
-      "date": "2026-01-30",
-      "dob": "",
-      "venue": "Clemson Indoor Track & Field Complex, Clemson, SC (USA) (i)",
-      "isNew": false
-    },
-    {
       "name": "Brooke WALDEN",
       "country": "USA",
       "gender": "w",
@@ -27983,7 +27983,7 @@
       "date": "2026-01-15",
       "dob": "1996-07-22",
       "venue": "SGAFKST Arena, Smolensk (RUS) (i)",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Elisa VICENTE",
@@ -32222,6 +32222,18 @@
       "isNew": false
     },
     {
+      "name": "Tamer REEM",
+      "country": "EGY",
+      "gender": "w",
+      "ageClass": "u20",
+      "mark": 3.7,
+      "unit": "m",
+      "date": "2026-11-13",
+      "dob": "2007-04-08",
+      "venue": "Maadi Olympic Center, Cairo (EGY)",
+      "isNew": true
+    },
+    {
       "name": "Alexis PHILLIPS",
       "country": "USA",
       "gender": "w",
@@ -33446,6 +33458,18 @@
       "isNew": false
     },
     {
+      "name": "Nadezhda MELNIK",
+      "country": "RUS",
+      "gender": "w",
+      "ageClass": "u20",
+      "mark": 3.65,
+      "unit": "m",
+      "date": "2026-05-19",
+      "dob": "2008-03-05",
+      "venue": "Yelena Yelesina Stadium, Chelyabinsk (RUS)",
+      "isNew": true
+    },
+    {
       "name": "Samar AL MANSOURI",
       "country": "QAT",
       "gender": "w",
@@ -33674,19 +33698,7 @@
       "isNew": false
     },
     {
-      "name": "Nadezhda MELNIK",
-      "country": "RUS",
-      "gender": "w",
-      "ageClass": "u20",
-      "mark": 3.65,
-      "unit": "m",
-      "date": "2026-06-27",
-      "dob": "2008-03-05",
-      "venue": "Central Stadium, Kazan (RUS)",
-      "isNew": false
-    },
-    {
-      "name": "Veronica SHAVROVA",
+      "name": "Veronika SHAVROVA",
       "country": "RUS",
       "gender": "w",
       "ageClass": "u20",
@@ -33695,7 +33707,7 @@
       "date": "2026-06-27",
       "dob": "2007-10-19",
       "venue": "Central Stadium, Kazan (RUS)",
-      "isNew": false
+      "isNew": true
     },
     {
       "name": "Lany Jane SAGUAN",
@@ -35930,6 +35942,18 @@
       "isNew": false
     },
     {
+      "name": "Arisa BURGESS",
+      "country": "GBR",
+      "gender": "w",
+      "ageClass": "senior",
+      "mark": 3.6,
+      "unit": "m",
+      "date": "2026-12-06",
+      "dob": "",
+      "venue": "Loughborough University Indoor Track, Loughborough (GBR) (i)",
+      "isNew": true
+    },
+    {
       "name": "Elisabete TAVARES ANSEL",
       "country": "POR",
       "gender": "w",
@@ -35975,30 +35999,6 @@
       "date": "2026-04-18",
       "dob": "",
       "venue": "Gibson Track & Field Complex, Terre Haute, IN (USA)",
-      "isNew": false
-    },
-    {
-      "name": "Alva BACK",
-      "country": "SWE",
-      "gender": "w",
-      "ageClass": "senior",
-      "mark": 3.59,
-      "unit": "m",
-      "date": "2026-07-31",
-      "dob": "2006-05-12",
-      "venue": "Sollentunavallen, Sollentuna (SWE)",
-      "isNew": false
-    },
-    {
-      "name": "Emilee EARL",
-      "country": "USA",
-      "gender": "w",
-      "ageClass": "senior",
-      "mark": 3.58,
-      "unit": "m",
-      "date": "2026-02-13",
-      "dob": "",
-      "venue": "GVSU Kelly Family Sports Cente, Allendale, MI (USA) (i)",
       "isNew": false
     }
   ]
